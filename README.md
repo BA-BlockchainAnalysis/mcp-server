@@ -50,7 +50,7 @@ compliance gate, token safety) with our Agent Skills — portable across Claude
 Code, Codex, Cursor, and 30+ tools:
 
 ```bash
-npx skills add blockchainanalysis/skills
+npx skills add BA-BlockchainAnalysis/skills
 ```
 
-Repo: https://github.com/blockchainanalysis/skills
+Repo: https://github.com/BA-BlockchainAnalysis/skills
